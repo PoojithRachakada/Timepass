@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>Birthday Wishes Card</title>
+
+</head>
+<body>
+<div>
+	<p id="bg-text">.</p>
+	<div class="birthday-card">
+        <img src="https://thumbs.dreamstime.com/b/colorful-happy-birthday-cupcakes-candles-spelling-148323072.jpg" alt="Birthday Balloons" class="animate">
+        <h1 class="animate" id="displayArea">Happy Birthday! Marta</h1>
+        <p class="animate">Wishing you a day filled with joy, laughter, and all the happiness in the world.</p>
+    </div>
+
+    </div>
+    <script>
+// Your array of unique language text
+//const unique_lang_text = ["Hello", "Bonjour", "Hola", "Guten Tag", "Ciao"];
+function init_fun(){
+let lang_text=ArrayLang();
+let temp1=new Set(lang_text);
+unique_lang_text=[...temp1];
+}
+let unique_lang_text=[];
+
+// Function to display each element with a time interval of 5 seconds
+function displayArrayElements() {
+    let index = 0;
+    const displayArea = document.getElementById('displayArea');
+
+    setInterval(() => {
+        if (index < unique_lang_text.length) {
+            const newElement = document.createElement('div');
+            newElement.textContent = unique_lang_text[index];
+            displayArea.appendChild(newElement);
+            index++;
+        } else {
+            index = 0; // Reset index if you want to loop the array
+        }
+    }, 1000); // 5000 milliseconds = 5 seconds
+}
+
+init_fun();
+// Call the function to start displaying the elements
+displayArrayElements();
+
+function ArrayLang(){
+
+lang_text=['English---->Happy Birthday Marta','Pashto---->د زوکړې کلیزه مبارک رکسینا', 'Persian---->تولدت مبارک رکستینا', "Uzbek---->Tug'ilgan kuningiz bilan, Marta", 'Swedish---->Grattis på födelsedagen Marta', 'Albanian---->Gëzuar ditëlindjen Marta',  'Arabic---->عيد ميلاد سعيد ريكستينا', 'French---->Joyeux anniversaire Marta', 'Kabyle---->Amulli ameggaz Marta',  'Catalan---->Feliç aniversari Marta',  'Lingala---->Ntokozo Mbambo Rexina', 'Portuguese---->Feliz Aniversário Marta',  'Spanish---->Feliz Cumpleaños Marta',  'Spanish---->Feliz Cumpleaños Marta',  'Spanish---->Feliz Cumpleaños Marta', 'Armenian---->Ծնունդդ շնորհավոր Marta', 'Dutch---->Gelukkige verjaardag Marta', 'Spanish---->Feliz Cumpleaños Marta',   'German---->Alles Gute zum Geburtstag Marta', 'Azerbaijani---->Doğum gününüz mübarək Marta', 'Azerbaijani---->Doğum gününüz mübarək Marta',  'Spanish---->Feliz Cumpleaños Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'Bangla---->শুভ জন্মদিন রেক্সটিনা',   'Spanish---->Feliz Cumpleaños Marta', 'Belarusian---->З днём нараджэння Рэксціна', 'Russian---->С днем рождения, Рекстина', 'Dutch---->Gelukkige verjaardag Marta',  'French---->Joyeux anniversaire Marta', 'German---->Alles Gute zum Geburtstag Marta',  'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'Yoruba---->Happy Birthday Marta',  'Spanish---->Feliz Cumpleaños Marta', 'Dzongkha---->དགའ་སྟོན་གྱི་དུས་སྟོན་ Marta', 'Quechua---->Allin p&#39;unchaw Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Bosnian---->Sretan rođendan Marta', 'Bosnian---->Sretan rođendan Marta', 'Croatian---->Sretan rođendan Marta',  'Serbian---->Srećan rođendan Marta', 'Serbian---->Srećan rođendan Marta',  'Tswana---->Happy Birthday Marta',  'Portuguese---->Feliz Aniversário Marta', 'Spanish---->Feliz Cumpleaños Marta',   'Spanish---->Feliz Cumpleaños Marta', 'Malay---->Selamat Hari Lahir Marta', 'Malay---->Selamat Hari Lahir Marta', 'Bulgarian---->Честит рожден ден, Marta',  'French---->Joyeux anniversaire Marta', 'Fulah---->Restina, ñalngu nguu ina weltii e maa',  'French---->Joyeux anniversaire Marta', 'Rundi---->Isabukuru nziza Marta', 'Khmer---->រីករាយថ្ងៃខួបកំណើត Marta',  'French---->Joyeux anniversaire Marta', 'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'French---->Joyeux anniversaire Marta', 'Inuktitut---->ᓇᓪᓕᐅᑎᑦᑎᐊᕆᑦ ᕆᒃᔅᑏᓇ','Spanish---->Feliz Cumpleaños Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Kabuverdianu---->Bonsai bonsai rebeu', 'Portuguese---->Feliz Aniversário Marta', 'Dutch---->Gelukkige verjaardag Marta', 'Spanish---->Feliz Cumpleaños Marta',  'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'Lingala---->Ntokozo Mbambo Rexina', 'Sango---->Joyeux anniversaire ti Réxtina', 'Spanish---->Feliz Cumpleaños Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'French---->Joyeux anniversaire Marta',  'Spanish---->Feliz Cumpleaños Marta', 'Cantonese---->生日快樂Marta', 'Chinese---->生日快乐Marta', 'Chinese---->生日快乐Marta', 'Tibetan---->སྟོད་ཆ ། སྟོད་ཆ །', 'Uyghur---->Happy Birthday Marta',    'Spanish---->Feliz Cumpleaños Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'French---->Joyeux anniversaire Marta', 'French---->Joyeux anniversaire Marta', 'Lingala---->Ntokozo Mbambo Rexina', 'French---->Joyeux anniversaire Marta', 'Lingala---->Ntokozo Mbambo Rexina','Swahili---->Furaha ya Siku ya Kuzaliwa Marta',  'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'Croatian---->Sretan rođendan Marta',  'Spanish---->Feliz Cumpleaños Marta', 'Dutch---->Gelukkige verjaardag Marta', 'Spanish---->Feliz Cumpleaños Marta',  'Greek---->Χρόνια Πολλά Marta', 'Turkish---->Doğum Günün Kutlu Olsun Marta', 'Czech---->Všechno nejlepší k narozeninám Marta',  'Danish---->Tillykke med fødselsdagen Marta',  'Faroese---->Gleðiligur føðingardagur Marta',  'Arabic---->عيد ميلاد سعيد ريكستينا', 'French---->Joyeux anniversaire Marta', 'Somali---->Happy Birthday Marta',  'Spanish---->Feliz Cumpleaños Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Quechua---->Kusi p&#39;unchaw Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'Portuguese---->Feliz Aniversário Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'Tigrinya---->Happy Birthday Marta',  'Estonian---->Palju õnne sünnipäevaks, Marta',  'Swati---->Sijabulile Marta', 'Amharic---->መልካም የልደት ቀን Marta','Oromo---->Baga Guyyaa Dhaloota Kee Geesse Marta', 'Somali---->Happy Birthday Marta', 'Tigrinya---->Happy Birthday Marta',   'Spanish---->Feliz Cumpleaños Marta', 'Faroese---->Gleðiligur føðingardagur Marta',   'Finnish---->Hyvää syntymäpäivää Marta','Swedish---->Grattis på födelsedagen Marta', 'Breton---->Deiz-ha-bloaz laouen dit Marta', 'Catalan---->Feliç aniversari Marta', 'Corsican---->Bon anniversariu Marta',  'French---->Joyeux anniversaire Marta', 'Occitan---->Bon anniversari Marta', 'Portuguese---->Feliz Aniversário Marta','French---->Joyeux anniversaire Marta', 'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'French---->Joyeux anniversaire Marta',  'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'Georgian---->Happy Birthday Marta',  'German---->Alles Gute zum Geburtstag Marta', 'Low German---->Alles Gute zum Geburtstag', 'Akan---->Horse for cindy Ԑwↄfohyԑde pa',  'Ewe---->Happy Dzigbe Marta', 'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'Hausa---->Barka da ranar haihuwa Marta',   'Greek---->Χρόνια Πολλά Marta', 'Danish---->Tillykke med fødselsdagen Marta', 'Spanish---->Feliz Cumpleaños Marta',  'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'Spanish---->Feliz Cumpleaños Marta',  'Spanish---->Feliz Cumpleaños Marta',  'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'Portuguese---->Feliz Aniversário Marta', 'French---->Joyeux anniversaire Marta', 'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Cantonese---->雷克斯蒂娜生日快樂', 'Chinese---->生日快樂Marta', 'Chinese---->生日快樂Marta',   'Hungarian---->Boldog születésnapot Marta',  'Icelandic---->Til hamingju með afmælið Marta', 'Assamese---->শুভ জন্মদিন ৰেক্স্টিনা', 'Bangla---->শুভ জন্মদিন রেক্সটিনা', 'Gujarati---->જન્મદિવસની શુભેચ્છા રેક્સ્ટિના', 'Hindi---->हैप्पी बर्थडे रेक्सटिना', 'Kannada---->ಜನ್ಮದಿನದ ಶುಭಾಶಯಗಳು ರೆಕ್ಸ್ಟಿನಾ', 'Kashmiri---->जन्मदिन कि ढेर सारी शुभकामनाये', 'Kashmiri---->जन्मदिन कि ढेर सारी शुभकामनाये', 'Kashmiri---->जन्मदिन कि ढेर सारी शुभकामनाये', 'Malayalam---->ഹാപ്പി ബർത്ത്ഡേ റെക്സ്റ്റീന', 'Manipuri---->ঐহাক্না অদোমগী মফমদা ঐহাক্কী মফমদা থাগৎচরি ।', 'Manipuri---->ঐহাক্না অদোমগী মফমদা ঐহাক্কী মফমদা থাগৎচরি ।', 'Marathi---->वाढदिवसाच्या हार्दिक शुभेच्छा रेक्स्टिना', 'Nepali---->जन्मदिनको शुभकामना रेक्सटिना', 'Odia---->ଜନ୍ମଦିନର ଶୁଭେଚ୍ଛା', 'Punjabi---->ਜਨਮ ਦਿਨ ਮੁਬਾਰਕ Marta', 'Sanskrit---->जन्मदिवसस्य शुभाशयाः - विकिसूक्तिः', 'Santali---->ᱥᱛᱤ ᱟᱞᱚ ᱠᱚ ᱧᱩᱢ ᱠᱚ ᱢᱟ ᱾ ᱠᱨᱤᱠᱮᱴ ᱞᱟ.', 'Santali---->ᱥᱛᱤ ᱟᱞᱚ ᱠᱚ ᱧᱩᱢ ᱠᱚ ᱢᱟ ᱾ ᱠᱨᱤᱠᱮᱴ ᱞᱟ.', 'Tamil---->இனிய பிறந்தநாள் வாழ்த்துக்கள் ரெக்ஸ்டினா', 'Telugu---->హ్యాపీ బర్త్ \u200c డే రెక్టినా', 'Tibetan---->སྟོད་ཆ ། སྟོད་ཆ །', 'Urdu---->سالگرہ مبارک ہو Marta', 'Urdu---->سالگرہ مبارک ہو Marta', 'Urdu---->سالگرہ مبارک ہو Marta',  'Indonesian---->Selamat Ulang Tahun Marta', 'Javanese---->Sugeng tanggap warsa Marta', 'Kurdish, Sorani---->پیرۆزبایی رۆژی له دایکبوونت کاکه سیروان', 'Persian---->تولدت مبارک رکستینا', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'Kurdish, Sorani---->پیرۆزبایی رۆژی له دایکبوونت کاکه سیروان',  'Irish---->Happy Birthday Marta',  'Manx---->lá breithe sona', 'Arabic---->عيد ميلاد سعيد ريكستينا',  'Hebrew---->יום הולדת שמח, רקסטינה', 'Catalan---->Feliç aniversari Marta',  'Friulian---->Tancj auguris di bon Nadâl a Renzo', 'German---->Alles Gute zum Geburtstag Marta', 'Italian---->Buon compleanno Marta', 'Sardinian---->Buon natale a chi aò tze tze', 'Sicilian---->Tanti auguri rexina',   'Japanese---->お誕生日おめでとうございますMarta',  'Arabic---->عيد ميلاد سعيد ريكستينا', 'Kazakh---->Туған күніңіз құтты болсын Marta', 'Russian---->С днем рождения, Рекстина', 'Kamba---->Happy Birthday kya hai', 'Kikuyu---->Happy Birthday to Phú hĩ hĩ hĩ', 'Luo---->Joyeux noël ma Marta', 'Oromo---->Baga Guyyaa Dhaloota Kee Geesse Marta','Somali---->Happy Birthday Marta', 'Swahili---->Furaha ya Siku ya Kuzaliwa Marta', 'Albanian---->Gëzuar ditëlindjen Marta', 'Serbian---->Srećan rođendan Marta', 'Serbian---->Srećan rođendan Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'Kyrgyz---->Happy Туулган күн Marta', 'Russian---->С днем рождения, Рекстина', 'Lao---->ສຸກສັນວັນເກີດ Marta', 'Spanish---->Feliz Cumpleaños Marta',  'Latvian---->Daudz laimes dzimšanas dienā Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا',  'Southern Sotho---->Ho Ho Ho Happy Birthday Marta',  'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'German---->Alles Gute zum Geburtstag Marta',  'Lithuanian---->Su gimtadieniu, Marta',  'French---->Joyeux anniversaire Marta', 'German---->Alles Gute zum Geburtstag Marta', 'Luxembourgish---->Ik ben heel benieuwd naar jouw mening laat het me weten in de comments', 'Portuguese---->Feliz Aniversário Marta', 'Chinese---->生日快樂Marta', 'Chinese---->生日快樂Marta',  'Portuguese---->Feliz Aniversário Marta',  'French---->Joyeux anniversaire Marta', 'Malagasy---->Happy Birthday Marta',  'Nyanja---->Tsiku labwino lobadwa Marta',  'Malay---->Selamat Hari Lahir Marta', 'Malay---->Selamat Hari Lahir Marta', 'Tamil---->இனிய பிறந்தநாள் வாழ்த்துக்கள் ரெக்ஸ்டினா', 'Dhivehi---->ހެޕީ ބާރތްޑޭ ރެކްސްޓީނާ',  'Bambara---->Bon anniversaire de Marta yé yé', 'French---->Joyeux anniversaire Marta', 'Maltese---->Gëzuar it-Twelid Marta',  'French---->Joyeux anniversaire Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'French---->Joyeux anniversaire Marta', 'Fulah---->Restina, ñalngu nguu ina weltii e maa',  'French---->Joyeux anniversaire Marta', 'French---->Joyeux anniversaire Marta',  'Spanish---->Feliz Cumpleaños Marta',  'Romanian---->La mulți ani Marta', 'Russian---->С днем рождения, Рекстина', 'French---->Joyeux anniversaire Marta', 'Mongolian---->Төрсөн өдрийн мэнд хүргэе Marta',  'Serbian---->Srećan rođendan Marta', 'Serbian---->Srećan rođendan Marta',  'Spanish---->Feliz Cumpleaños Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا', 'Central Atlas Tamazight---->ⴰⵙⴼⵓⴳⵍⵓ ⵙ ⵡⴰⵙⵙ ⵏ ⵜⵍⴰⵍⵉⵜ', 'French---->Joyeux anniversaire Marta','Portuguese---->Feliz Aniversário Marta', 'Burmese---->မင်္ဂလာမွေးနေ့ Marta',  'Afrikaans---->Gelukkige Verjaarsdag Marta',   'Nepali---->जन्मदिनको शुभकामना रेक्सटिना', 'Dutch---->Gelukkige verjaardag Marta',  'Low German---->Alles Gute zum Geburtstag', 'Western Frisian---->Lokkige jierdei Marta', 'French---->Joyeux anniversaire Marta',  'Maori---->Ngā mihi o te rā whānau Marta', 'Spanish---->Feliz Cumpleaños Marta', 'French---->Joyeux anniversaire Marta', 'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'Hausa---->Barka da ranar haihuwa Marta',  'Fulah---->Restina, ñalngu nguu ina weltii e maa', 'Hausa---->Barka da ranar haihuwa Marta', 'Igbo---->Obi ụtọ na Birthday Marta','Yoruba---->Happy Birthday Marta',   'Korean---->생일 축하합니다 렉스티나', 'Albanian---->Gëzuar ditëlindjen Marta', 'Macedonian---->Среќен роденден Marta',   'Norwegian Bokmål---->Gratulerer med dagen Marta', 'Norwegian Nynorsk---->Gratulerer med dagen Marta', 'Arabic---->عيد ميلاد سعيد ريكستينا',  'Pashto---->د زوکړې کلیزه مبارک رکسینا', 'Punjabi---->ਜਨਮ ਦਿਨ ਮੁਬਾਰਕ Marta', 'Punjabi---->ਜਨਮ ਦਿਨ ਮੁਬਾਰਕ Marta', 'Sindhi---->سالگراه مبارڪ Marta', 'Urdu---->سالگرہ مبارک ہو Marta', 'Urdu---->سالگرہ مبارک ہو Marta', 'Urdu---->سالگرہ مبارک ہو Marta',  'Arabic---->عيد ميلاد سعيد ريكستينا', 'Spanish---->Feliz Cumpleaños Marta',  'Guarani---->Happy Birthday ha ha ha', 'Spanish---->Feliz Cumpleaños Marta', 'Quechua---->Kusi p&#39;unchaw Marta', 'Spanish---->Feliz Cumpleaños Marta', 'Cebuano---->Malipayong Adlawng Natawhan Marta',  'Filipino---->Maligayang Kaarawan Marta', 'Spanish---->Feliz Cumpleaños Marta']
+
+return lang_text;
+
+}
+
+</script>
+<style>
+
+/* /* styles.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    
+   background-image:url('https://png.pngtree.com/thumb_back/fh260/background/20230315/pngtree-birthday-party-balloon-decoration-background-image_1948375.jpg');
+}
+
+
+
+#displayArea{
+font-size: 28px;
+    color: #333;
+    margin-top: 20px;
+    animation: fadeIn 1.5s ease infinite;
+
+}
+
+.birthday-card {
+    text-align: center;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    animation: fadeIn 2s ease infinite;
+}
+
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-top: 20px;
+    animation: slideInLeft 1.5s ease infinite;
+}
+
+p {
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+    animation: slideInRight 1.5s ease infinite;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideInLeft {
+    0% { opacity: 0; transform: translateX(-20px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+    0% { opacity: 0; transform: translateX(20px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+ */
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap'); body { display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #2c3e50; margin: 0; font-family: 'Pacifico', cursive; } #bg-text { font-size: 3rem; color: #ecf0f1; position: relative; animation: colorChange 3s infinite; } @keyframes colorChange { 0% { color: #e74c3c; } 33% { color: #f1c40f; } 66% { color: #2ecc71; } 100% { color: #e74c3c; } } #bg-text::after { content: "🎉From PMI MDG Team🎉"; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(45deg, rgba(255,255,255,0.3), rgba(255,255,255,0)); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); animation: shine 10s infinite linear; } @keyframes shine { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); }
+
+</style>
+</body>
+</html>
